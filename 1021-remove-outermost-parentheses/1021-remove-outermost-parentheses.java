@@ -1,16 +1,23 @@
 class Solution {
     public String removeOuterParentheses(String s) {
-        StringBuilder res = new StringBuilder();
-        int bal = 0;
+        Deque<Character> st = new ArrayDeque<>();
+        StringBuilder ans = new StringBuilder();
+
         for (char c : s.toCharArray()) {
             if (c == '(') {
-                if (bal > 0) res.append(c);
-                bal++;
-            } else {
-                bal--;
-                if (bal > 0) res.append(c);
+                if (!st.isEmpty())
+                    ans.append(c);
+
+                st.push(c);
+            } 
+            else {
+                st.pop();
+
+                if (!st.isEmpty())
+                    ans.append(c);
             }
         }
-        return res.toString();
+
+        return ans.toString();
     }
 }

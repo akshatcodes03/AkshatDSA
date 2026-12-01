@@ -1,10 +1,24 @@
+
 class Solution {
     public boolean isValid(String s) {
-        while (s.contains("()") || s.contains("[]") || s.contains("{}")) {
-            s = s.replace("()", "")
-                 .replace("[]", "")
-                 .replace("{}", "");
+        Deque<Character> st = new ArrayDeque<>();
+
+        for (char c : s.toCharArray()) {
+            if (c == '(' || c == '{' || c == '[') {
+                st.push(c);
+            } 
+            else {
+                if (st.isEmpty()) return false;
+
+                char top = st.pop();
+
+                if (c == ')' && top != '(' ||
+                    c == '}' && top != '{' ||
+                    c == ']' && top != '[')
+                    return false;
+            }
         }
-        return s.isEmpty();
+
+        return st.isEmpty();
     }
 }

@@ -12,10 +12,10 @@ class Solution {
 
                 char top = st.pop();
 
-                if (c == ')' && top != '(' ||
-                    c == '}' && top != '{' ||
-                    c == ']' && top != '[')
+                if (c == ')' && top != '(' || c == '}' && top != '{' || c == ']' && top != '['){
                     return false;
+                }
+                
             }
         }
 

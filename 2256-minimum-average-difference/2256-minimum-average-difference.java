@@ -6,12 +6,12 @@ class Solution {
         long c = Long.MAX_VALUE;
         int ans = 0;
 
-        // Calculate total sum
+       
         for (int num : nums) {
             a += num;
         }
 
-        // Traverse array
+       
         for (int i = 0; i < nums.length; i++) {
 
             b += nums[i];

@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/akshatcodes03/AkshatDSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/akshatcodes03/AkshatDSA/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/akshatcodes03/AkshatDSA/tree/master/0223-rectangle-area) |
+| [0233-number-of-digit-one](https://github.com/akshatcodes03/AkshatDSA/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/akshatcodes03/AkshatDSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/akshatcodes03/AkshatDSA/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/akshatcodes03/AkshatDSA/tree/master/0292-nim-game) |
@@ -604,6 +605,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0070-climbing-stairs](https://github.com/akshatcodes03/AkshatDSA/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/akshatcodes03/AkshatDSA/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshatcodes03/AkshatDSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0233-number-of-digit-one](https://github.com/akshatcodes03/AkshatDSA/tree/master/0233-number-of-digit-one) |
 | [0338-counting-bits](https://github.com/akshatcodes03/AkshatDSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/akshatcodes03/AkshatDSA/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/akshatcodes03/AkshatDSA/tree/master/0509-fibonacci-number) |
@@ -750,6 +752,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/akshatcodes03/AkshatDSA/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/akshatcodes03/AkshatDSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/akshatcodes03/AkshatDSA/tree/master/0206-reverse-linked-list) |
+| [0233-number-of-digit-one](https://github.com/akshatcodes03/AkshatDSA/tree/master/0233-number-of-digit-one) |
 | [0234-palindrome-linked-list](https://github.com/akshatcodes03/AkshatDSA/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/akshatcodes03/AkshatDSA/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/akshatcodes03/AkshatDSA/tree/master/3483-unique-3-digit-even-numbers) |

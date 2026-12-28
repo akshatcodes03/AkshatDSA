@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/akshatcodes03/AkshatDSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/akshatcodes03/AkshatDSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/akshatcodes03/AkshatDSA/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/akshatcodes03/AkshatDSA/tree/master/0089-gray-code) |
 | [0149-max-points-on-a-line](https://github.com/akshatcodes03/AkshatDSA/tree/master/0149-max-points-on-a-line) |
 | [0171-excel-sheet-column-number](https://github.com/akshatcodes03/AkshatDSA/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/akshatcodes03/AkshatDSA/tree/master/0189-rotate-array) |
@@ -591,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/akshatcodes03/AkshatDSA/tree/master/0039-combination-sum) |
+| [0089-gray-code](https://github.com/akshatcodes03/AkshatDSA/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/akshatcodes03/AkshatDSA/tree/master/0090-subsets-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/akshatcodes03/AkshatDSA/tree/master/0301-remove-invalid-parentheses) |
 ## Dynamic Programming
@@ -624,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/akshatcodes03/AkshatDSA/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/akshatcodes03/AkshatDSA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/akshatcodes03/AkshatDSA/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/akshatcodes03/AkshatDSA/tree/master/0190-reverse-bits) |

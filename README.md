@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0090-subsets-ii](https://github.com/akshatcodes03/AkshatDSA/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshatcodes03/AkshatDSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/akshatcodes03/AkshatDSA/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/akshatcodes03/AkshatDSA/tree/master/0137-single-number-ii) |
 | [0149-max-points-on-a-line](https://github.com/akshatcodes03/AkshatDSA/tree/master/0149-max-points-on-a-line) |
 | [0162-find-peak-element](https://github.com/akshatcodes03/AkshatDSA/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/akshatcodes03/AkshatDSA/tree/master/0169-majority-element) |
@@ -629,6 +630,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0089-gray-code](https://github.com/akshatcodes03/AkshatDSA/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/akshatcodes03/AkshatDSA/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/akshatcodes03/AkshatDSA/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/akshatcodes03/AkshatDSA/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/akshatcodes03/AkshatDSA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/akshatcodes03/AkshatDSA/tree/master/0191-number-of-1-bits) |
 | [0338-counting-bits](https://github.com/akshatcodes03/AkshatDSA/tree/master/0338-counting-bits) |

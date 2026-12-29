@@ -21,7 +21,7 @@ class Solution {
 
                 int prev = mask ^ bit;
 
-                // Last node banne ki permission mil gayi 💀
+                
                 if ((prev & pre[i]) == pre[i] &&
                     (mask & out[i]) == 0 &&
                     dp[prev] != Long.MIN_VALUE) {

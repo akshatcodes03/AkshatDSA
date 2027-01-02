@@ -23,5 +23,19 @@ class Solution {
         }
 
         return second;
+
+        //         Set<Integer> d=new HashSet<>();
+        // for(char ch:s.toCharArray()){
+        //     if(Character.isDigit(ch)){
+        //         d.add(ch-'0');
+        //     }
+        // }
+        // if(d.size()<2)return -1;
+        // List<Integer> l=new ArrayList<>(d);
+        // Collections.sort(l);
+        // return l.get(l.size()-2);
     }
 }
+
+    
+    

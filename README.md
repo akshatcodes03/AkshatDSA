@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0713-subarray-product-less-than-k](https://github.com/akshatcodes03/AkshatDSA/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/akshatcodes03/AkshatDSA/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/akshatcodes03/AkshatDSA/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0766-toeplitz-matrix](https://github.com/akshatcodes03/AkshatDSA/tree/master/0766-toeplitz-matrix) |
 | [0812-largest-triangle-area](https://github.com/akshatcodes03/AkshatDSA/tree/master/0812-largest-triangle-area) |
 | [0835-image-overlap](https://github.com/akshatcodes03/AkshatDSA/tree/master/0835-image-overlap) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/akshatcodes03/AkshatDSA/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0766-toeplitz-matrix](https://github.com/akshatcodes03/AkshatDSA/tree/master/0766-toeplitz-matrix) |
 | [0835-image-overlap](https://github.com/akshatcodes03/AkshatDSA/tree/master/0835-image-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/akshatcodes03/AkshatDSA/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/akshatcodes03/AkshatDSA/tree/master/0892-surface-area-of-3d-shapes) |
